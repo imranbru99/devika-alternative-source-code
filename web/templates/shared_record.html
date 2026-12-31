@@ -1,0 +1,1 @@
+{{define "page"}}{{template "pubtop" .}}<div class="wrap page recpage"><h1 dir="auto">{{.Study.title}}</h1>{{template "record" (dict "Dec" .Dec "Snap" .Snap "Study" .Study "Rejected" .Rejected "Shifts" .Shifts "Trials" .Trials "Facts" .Facts "Reviews" .Reviews "ReviewSay" .ReviewSay "Names" false "Inside" false)}}</div>{{template "pubend" .}}{{end}}
